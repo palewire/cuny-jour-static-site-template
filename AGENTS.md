@@ -161,6 +161,9 @@ npm run format      # Prettier (writes changes)
 npm run test        # Vitest, once
 ```
 
+The `Makefile` wraps the same commands: `make install`, `make lint`,
+`make test`, `make build`, and `make check` (lint, test and build together).
+
 If you started a dev server (`npm run dev`) or Storybook (`npm run storybook`),
 visually verify the change in a browser before reporting success.
 

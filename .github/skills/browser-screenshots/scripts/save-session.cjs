@@ -45,8 +45,8 @@ function parseArgs(args) {
   return options;
 }
 
+// eslint-disable-next-line no-unused-vars
 async function saveSession(options) {
-  // eslint-disable-line no-unused-vars
   // Ensure session directory exists
   if (!fs.existsSync(SESSION_DIR)) {
     fs.mkdirSync(SESSION_DIR, { recursive: true });
