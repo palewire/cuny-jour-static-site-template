@@ -12,7 +12,7 @@
   - footer: Optional snippet rendered in a footer area with a distinct background
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Card from '$lib/components/Data/Card.svelte';
 
   const { Story } = defineMeta({

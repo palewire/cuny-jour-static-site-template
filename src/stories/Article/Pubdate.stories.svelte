@@ -10,7 +10,7 @@
   - date: Date string to display (YYYY-MM-DD preferred)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Pubdate from '$lib/components/Article/Pubdate.svelte';
 
   const { Story } = defineMeta({

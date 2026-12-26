@@ -3,7 +3,7 @@
 
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Tag from '$lib/components/Data/Tag.svelte';
 
   const { Story } = defineMeta({

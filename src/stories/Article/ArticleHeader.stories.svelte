@@ -12,7 +12,7 @@
   - pubDate: Publication date in YYYY-MM-DD format (optional)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import ArticleHeader from '$lib/components/Article/ArticleHeader.svelte';
 
   const { Story } = defineMeta({

@@ -9,7 +9,7 @@
   - photo: Object with filename, title, caption, and credit
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import PhotoSlide from '$lib/components/MultimediaGallery/PhotoSlide.svelte';
 
   const { Story } = defineMeta({

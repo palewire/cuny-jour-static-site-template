@@ -2,7 +2,7 @@
   A bold hero combined with a Lottie animation, search input, and a ranking list of cards.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import DatabaseHeader from '$lib/components/Data/DatabaseHeader.svelte';
   import SearchInput from '$lib/components/Forms/SearchInput.svelte';
   import LottieGraphic from '$lib/components/Media/LottieGraphic.svelte';

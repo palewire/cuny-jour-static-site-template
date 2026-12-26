@@ -29,8 +29,6 @@ const config = {
         },
       },
     },
-    // Svelte CSF: allows writing stories as .svelte files (cleaner for slot/children content)
-    '@storybook/addon-svelte-csf',
     // Accessibility: runs axe-core against every story to surface WCAG violations
     '@storybook/addon-a11y',
   ],

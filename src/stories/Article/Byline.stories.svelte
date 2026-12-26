@@ -8,7 +8,7 @@
   - byline: Author name(s) to display
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Byline from '$lib/components/Article/Byline.svelte';
 
   const { Story } = defineMeta({

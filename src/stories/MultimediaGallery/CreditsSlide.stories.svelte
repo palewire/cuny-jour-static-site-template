@@ -9,7 +9,7 @@
   - children: Content rendered inside the slide (Svelte snippet)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import CreditsSlide from '$lib/components/MultimediaGallery/CreditsSlide.svelte';
 
   const { Story } = defineMeta({

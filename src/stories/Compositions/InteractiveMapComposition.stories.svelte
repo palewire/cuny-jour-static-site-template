@@ -2,7 +2,7 @@
   Combine a geocoder search input with an interactive map that flies to the selected location and drops a marker.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
 
   const { Story } = defineMeta({
     title: 'Compositions/Interactive Map',

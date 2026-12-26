@@ -9,7 +9,7 @@
   - children: BigNumber (or other) components passed between opening/closing tags
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Dashboard from '$lib/components/Data/Dashboard.svelte';
   import BigNumber from '$lib/components/Data/BigNumber.svelte';
 

@@ -11,7 +11,7 @@
   - byline: Author attribution
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import TitleSlide from '$lib/components/MultimediaGallery/TitleSlide.svelte';
 
   const { Story } = defineMeta({

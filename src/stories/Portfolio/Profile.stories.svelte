@@ -16,7 +16,7 @@
   - bio: Optional multi-paragraph bio text (blank lines separate paragraphs)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Profile from '$lib/components/Portfolio/Profile.svelte';
 
   const { Story } = defineMeta({

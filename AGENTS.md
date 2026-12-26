@@ -11,14 +11,14 @@ course at the Craig Newmark Graduate School of Journalism at CUNY. Students
 click "Use this template" on GitHub to create their own copy, then publish
 data-driven stories to GitHub Pages.
 
-- **Framework:** SvelteKit 2 with Svelte 5 (runes)
-- **Build tool:** Vite 6
+- **Framework:** SvelteKit 3 with Svelte 5 (runes)
+- **Build tool:** Vite 8 (SvelteKit settings live in `vite.config.js`, there is no `svelte.config.js`)
 - **Styling:** SCSS via `vitePreprocess`
 - **Adapter:** `@sveltejs/adapter-static` — the site is fully prerendered to
   plain HTML/CSS/JS
 - **Hosting:** GitHub Pages, deployed by `.github/workflows/deploy.yml` on push
   to `main`
-- **Docs/component gallery:** Storybook 10, published at
+- **Docs/component gallery:** Storybook 11, published at
   `/<repo>/storybook/` alongside the main site
 - **Tests:** Vitest + @testing-library/svelte in a jsdom environment
 

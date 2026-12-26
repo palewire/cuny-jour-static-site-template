@@ -12,7 +12,7 @@
   - oninput: Callback fired when the user types
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import SearchInput from '$lib/components/Forms/SearchInput.svelte';
 
   const { Story } = defineMeta({

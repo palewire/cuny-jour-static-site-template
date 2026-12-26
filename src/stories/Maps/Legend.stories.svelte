@@ -5,7 +5,7 @@
   Legend renders threshold, continuous, diverging, categorical, and proportional symbol legends.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Legend from '$lib/components/Maps/Legend.svelte';
 
   const { Story } = defineMeta({

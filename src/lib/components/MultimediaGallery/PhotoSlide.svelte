@@ -14,7 +14,7 @@ USAGE EXAMPLE:
 }} />
 -->
 <script>
-  import { base } from '$app/paths';
+  import { asset } from '$app/paths';
 
   let {
     photo, // Object with filename, title, caption, and credit
@@ -22,7 +22,7 @@ USAGE EXAMPLE:
 </script>
 
 <div class="slide" data-slide data-photo>
-  <img src="{base}/photos/{photo.filename}" alt={photo.title} />
+  <img src={asset(`/photos/${photo.filename}`)} alt={photo.title} />
   <div class="caption">
     <div class="caption-inner">
       <h2>{photo.title}</h2>

@@ -3,7 +3,7 @@
   inputs that filter a responsive grid of Card components.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import SiteHeader from '$lib/components/Layout/SiteHeader.svelte';
   import SiteFooter from '$lib/components/Layout/SiteFooter.svelte';
   import ArticleHeader from '$lib/components/Article/ArticleHeader.svelte';
