@@ -11,7 +11,7 @@
   - children: Rich HTML content describing the methodology
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import MethodologyBox from '$lib/components/Article/MethodologyBox.svelte';
 
   const { Story } = defineMeta({

@@ -2,7 +2,7 @@
   A complete article page with all components assembled.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import SiteHeader from '$lib/components/Layout/SiteHeader.svelte';
   import ArticleHeader from '$lib/components/Article/ArticleHeader.svelte';
   import ArticleBody from '$lib/components/Article/ArticleBody.svelte';

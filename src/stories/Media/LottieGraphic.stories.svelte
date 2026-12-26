@@ -13,7 +13,7 @@
   - ariaLabel: Accessible label for the animation container
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import LottieGraphic from '$lib/components/Media/LottieGraphic.svelte';
 
   // Inline Lottie animation data: rotating circle and bar chart

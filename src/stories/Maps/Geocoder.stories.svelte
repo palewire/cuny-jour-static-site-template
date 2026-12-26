@@ -13,7 +13,7 @@
   - debounceMs: Debounce delay in milliseconds before querying
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Geocoder from '$lib/components/Maps/Geocoder.svelte';
 
   const { Story } = defineMeta({

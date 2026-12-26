@@ -9,7 +9,7 @@
   - text: The kicker label to display (required for visible output)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Kicker from '$lib/components/Article/Kicker.svelte';
 
   const { Story } = defineMeta({

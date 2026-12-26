@@ -10,7 +10,7 @@
   - links: Array of { headline, href } objects
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import RelatedLinks from '$lib/components/Article/RelatedLinks.svelte';
 
   const { Story } = defineMeta({

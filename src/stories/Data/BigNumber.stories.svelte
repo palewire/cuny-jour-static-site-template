@@ -11,7 +11,7 @@
   - footnote: Optional small clarifying text below the label (string)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import BigNumber from '$lib/components/Data/BigNumber.svelte';
 
   const { Story } = defineMeta({

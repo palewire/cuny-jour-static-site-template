@@ -20,7 +20,7 @@
   - credit: Optional credit line
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Map from '$lib/components/Maps/Map.svelte';
 
   const { Story } = defineMeta({

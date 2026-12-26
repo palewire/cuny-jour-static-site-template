@@ -9,7 +9,7 @@
   - navLinks: Array of { href, label } objects for navigation items
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import SiteHeader from '$lib/components/Layout/SiteHeader.svelte';
 
   const { Story } = defineMeta({

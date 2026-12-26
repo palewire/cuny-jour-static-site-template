@@ -14,7 +14,7 @@
   - popup: Optional function (feature) => htmlString for click popups
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import MapLayer from '$lib/components/Maps/MapLayer.svelte';
 
   const { Story } = defineMeta({

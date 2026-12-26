@@ -10,7 +10,7 @@
   - attribution: Optional source or speaker name (string)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Blockquote from '$lib/components/Article/Blockquote.svelte';
 
   const { Story } = defineMeta({

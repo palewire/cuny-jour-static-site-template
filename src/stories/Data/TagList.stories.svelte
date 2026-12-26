@@ -2,7 +2,7 @@
   A labeled group of Tag pills.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import TagList from '$lib/components/Data/TagList.svelte';
 
   const { Story } = defineMeta({

@@ -9,7 +9,7 @@
   - slide: Object with headline and body text
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import TextSlide from '$lib/components/MultimediaGallery/TextSlide.svelte';
 
   const { Story } = defineMeta({

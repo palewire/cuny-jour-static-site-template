@@ -17,7 +17,7 @@
   - graphic: Snippet rendered in a right column alongside the text
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import DatabaseHeader from '$lib/components/Data/DatabaseHeader.svelte';
   import LottieGraphic from '$lib/components/Media/LottieGraphic.svelte';
   import SearchInput from '$lib/components/Forms/SearchInput.svelte';

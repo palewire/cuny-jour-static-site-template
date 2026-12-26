@@ -11,7 +11,7 @@
   - credit: Optional shared photo credit line
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Diptych from '$lib/components/Media/Diptych.svelte';
   import Image from '$lib/components/Media/Image.svelte';
 

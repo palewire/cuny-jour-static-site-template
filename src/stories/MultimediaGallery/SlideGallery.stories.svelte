@@ -11,7 +11,7 @@
   - children: Slide components rendered inside the gallery (Svelte snippet)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import SlideGallery from '$lib/components/MultimediaGallery/SlideGallery.svelte';
   import TitleSlide from '$lib/components/MultimediaGallery/TitleSlide.svelte';
   import PhotoSlide from '$lib/components/MultimediaGallery/PhotoSlide.svelte';

@@ -9,7 +9,7 @@
   - children: Content passed between opening and closing tags (Svelte snippet)
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import ArticleBody from '$lib/components/Article/ArticleBody.svelte';
   import Blockquote from '$lib/components/Article/Blockquote.svelte';
 

@@ -6,7 +6,7 @@
   RankingCard is a horizontal card with rank number, optional image, title, and description.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import RankingList from '$lib/components/Data/RankingList.svelte';
   import RankingCard from '$lib/components/Data/RankingCard.svelte';
 

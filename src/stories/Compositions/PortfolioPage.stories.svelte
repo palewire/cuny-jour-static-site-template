@@ -4,7 +4,7 @@
   A personal portfolio page combining the Profile hero component with a responsive card grid of work samples.
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Profile from '$lib/components/Portfolio/Profile.svelte';
   import Card from '$lib/components/Data/Card.svelte';
   import CardGrid from '$lib/components/Data/CardGrid.svelte';

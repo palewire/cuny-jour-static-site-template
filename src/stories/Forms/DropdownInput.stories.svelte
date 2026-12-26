@@ -13,7 +13,7 @@
   - onchange: Callback fired when the selection changes
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import DropdownInput from '$lib/components/Forms/DropdownInput.svelte';
 
   const { Story } = defineMeta({

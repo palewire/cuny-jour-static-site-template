@@ -8,7 +8,7 @@
   - text: The headline text to display
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Headline from '$lib/components/Article/Headline.svelte';
 
   const { Story } = defineMeta({

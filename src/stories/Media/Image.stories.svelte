@@ -14,7 +14,7 @@
   - size: Layout size — "full" | "large" | "medium" | "small" (default: "full")
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import Image from '$lib/components/Media/Image.svelte';
 
   // Local image from the site's static/ directory

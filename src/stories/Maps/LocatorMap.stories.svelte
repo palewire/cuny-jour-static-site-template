@@ -16,7 +16,7 @@
   - credit: Optional credit line
 -->
 <script module>
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/sveltekit';
   import LocatorMap from '$lib/components/Maps/LocatorMap.svelte';
 
   const { Story } = defineMeta({
