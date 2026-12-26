@@ -24,7 +24,7 @@
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/svelte": "^5.4.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
