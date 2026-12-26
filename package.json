@@ -45,7 +45,7 @@
   "dependencies": {
     "@lottiefiles/dotlottie-web": "^0.84.0",
     "@modyfi/vite-plugin-yaml": "^1.1.1",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^5.6.1",
     "maplibre-gl": "^5.21.1"
   }
 }
