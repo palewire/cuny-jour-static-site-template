@@ -109,13 +109,13 @@ jobs:
       - build-storybook
     steps:
       - name: Download site artifact
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: site-build
           path: 'build'
 
       - name: Download storybook artifact
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: storybook-build
           path: 'build/storybook'
